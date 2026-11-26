@@ -1,0 +1,17 @@
+{
+  "ai": {
+    "provider": "openai-compatible",
+    "baseUrl": "https://api.openai.com/v1",
+    "model": "REPLACE_WITH_YOUR_TOOL_CAPABLE_MODEL",
+    "auth": "bearer",
+    "apiKeyEnv": "HOST_EVIDENCE_MODEL_KEY"
+  },
+  "hosts": [{
+    "id": "lab",
+    "label": "My test server",
+    "sshAlias": "my-lab",
+    "composeProject": "my-app",
+    "targets": [{ "id": "website", "label": "Website", "url": "https://app.example.com/", "address": "192.0.2.10" }],
+    "nginxConfigs": [{ "id": "site", "path": "/srv/my-app/nginx/site.conf" }]
+  }]
+}
