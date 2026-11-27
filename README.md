@@ -1,5 +1,7 @@
 # Host Evidence
 
+English | [简体中文](README.zh-CN.md)
+
 **AI-assisted troubleshooting for a Docker Compose website, with evidence you can inspect.**
 
 A local, single-user workbench for checking one configured Linux host over SSH. Describe a failure, let the model choose bounded checks, and review observations alongside its diagnosis. **v0.1 diagnoses only: it cannot restart, deploy, edit configuration, or delete data.**
